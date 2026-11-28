@@ -2,7 +2,7 @@
 
 Complete **Master of Computer Applications (MCA) — 1st Year** laboratory assignments, SQL/Python/AI programs, web designing projects, lab manuals, and study notes for **Brainware University** (Academic Session 2026–2028).
 
-> Looking for **PBL (Project-Based Learning)** projects? Check out [MCA-PBL-Project](https://github.com/abhishek-ray-dta/MCA-PBL-Project).
+> Looking for **PBL (Project-Based Learning)** projects? Check out [MCA-PBL-Project](https://github.com/im-abhishekray/MCA-PBL-Project).
 
 ---
 
@@ -38,7 +38,7 @@ MCA-1st-Year/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/abhishek-ray-dta/MCA-1st-Year.git
+   git clone https://github.com/im-abhishekray/MCA-1st-Year.git
    cd MCA-1st-Year
    ```
 2. **Run Python / AI Assignments:**
