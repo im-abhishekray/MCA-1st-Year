@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Content Layouts with Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: #0d6efd;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Company Name</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link active" href="#">Home</a>
+                <a class="nav-link" href="#">About</a>
+                <a class="nav-link" href="#">Services</a>
+                <a class="nav-link" href="#">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container text-center my-5">
+        <h1 class="fw-bold">Web Content Layouts with Bootstrap</h1>
+        <p class="text-muted mx-auto" style="max-width: 650px;">
+            Bootstrap's grid system allows for flexible, responsive web content layouts. This example page demonstrates three equal-width columns that adapt to different screen sizes.
+        </p>
+
+        <h2 class="mt-5 mb-4">Our Services</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="service-icon">&lt;/&gt;</div>
+                <h4>Service One</h4>
+                <p class="text-secondary">Some representative placeholder content for the first service here.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="service-icon">&lt;/&gt;</div>
+                <h4>Service Two</h4>
+                <p class="text-secondary">Some representative placeholder content for the second service here.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="service-icon">&lt;/&gt;</div>
+                <h4>Service Three</h4>
+                <p class="text-secondary">Some representative placeholder content for the third service here.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

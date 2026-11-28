@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 7 - CSS Positioning</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-bottom: 200px;
+        }
+
+        .header-fixed {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #333;
+            color: white;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .content {
+            margin-top: 60px;
+            padding: 20px;
+        }
+
+        .parent-relative {
+            position: relative;
+            height: 140px;
+            border: 2px solid #007bff;
+            background-color: #eaf3ff;
+            margin-top: 20px;
+            padding: 10px;
+        }
+
+        .child-absolute {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background-color: #007bff;
+            color: white;
+            padding: 8px 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-fixed">
+        Fixed Navigation Bar (position: fixed)
+    </div>
+
+    <div class="content">
+        <h2>CSS Positioning Demo</h2>
+        <p>This text is in normal document flow (position: static).</p>
+
+        <div class="parent-relative">
+            Relative Parent Container
+            <div class="child-absolute">
+                Absolute Positioned Child
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 8 - Sum of N Numbers</title>
+</head>
+<body>
+    <h2>Sum of N Natural Numbers</h2>
+    <label for="num">Enter N:</label>
+    <input type="number" id="num" min="1" value="5">
+    <button onclick="calculateSum()">Calculate</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function calculateSum() {
+            let n = parseInt(document.getElementById("num").value);
+            let sum = 0;
+            for (let i = 1; i <= n; i++) {
+                sum += i;
+            }
+            document.getElementById("result").innerText = "Sum of first " + n + " numbers is: " + sum;
+        }
+    </script>
+</body>
+</html>

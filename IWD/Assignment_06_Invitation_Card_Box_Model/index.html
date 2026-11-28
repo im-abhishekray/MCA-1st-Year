@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 6 - Invitation Card (Box Model)</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            width: 380px;
+            margin: 20px;
+            padding: 30px;
+            border: 6px double #8b0000;
+            background-color: #fffaf0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .card h1 {
+            color: #8b0000;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .card .details {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Annual Meet 2026</h1>
+        <p>You are cordially invited to celebrate our Annual University Meet.</p>
+        <div class="details">
+            <p>Date: December 20, 2026</p>
+            <p>Time: 5:00 PM onwards</p>
+            <p>Venue: Main Auditorium</p>
+        </div>
+    </div>
+</body>
+</html>

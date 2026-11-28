@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 12 - jQuery Events</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .box {
+            width: 280px;
+            padding: 20px;
+            background-color: lightblue;
+            border: 2px solid navy;
+            text-align: center;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+        input {
+            padding: 8px;
+            width: 260px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Mouse and Keyboard Events</h2>
+
+    <div id="mouseBox" class="box">
+        Hover or Click Me!
+    </div>
+
+    <input type="text" id="keyInput" placeholder="Type here for keyboard event...">
+
+    <p id="status">Status: Waiting for action...</p>
+
+    <script>
+        $(document).ready(function() {
+            $("#mouseBox").mouseenter(function() {
+                $(this).css("background-color", "lightgreen");
+                $("#status").text("Status: Mouse entered the box!");
+            }).mouseleave(function() {
+                $(this).css("background-color", "lightblue");
+                $("#status").text("Status: Mouse left the box!");
+            }).click(function() {
+                $("#status").text("Status: Box was clicked!");
+            });
+
+            $("#keyInput").keydown(function(event) {
+                $("#status").text("Status: Key pressed: " + event.key);
+            });
+        });
+    </script>
+</body>
+</html>

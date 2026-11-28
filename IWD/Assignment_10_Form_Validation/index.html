@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 10 - Form Validation</title>
+    <style>
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Registration Form Validation</h2>
+
+    <form onsubmit="return validateForm()">
+        <p>
+            <label for="username">Name:</label><br>
+            <input type="text" id="username">
+            <span id="nameError" class="error"></span>
+        </p>
+        <p>
+            <label for="useremail">Email:</label><br>
+            <input type="text" id="useremail">
+            <span id="emailError" class="error"></span>
+        </p>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        function validateForm() {
+            let name = document.getElementById("username").value.trim();
+            let email = document.getElementById("useremail").value.trim();
+            let isValid = true;
+
+            document.getElementById("nameError").innerText = "";
+            document.getElementById("emailError").innerText = "";
+
+            if (name === "") {
+                document.getElementById("nameError").innerText = "Name is required.";
+                isValid = false;
+            }
+
+            let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if (email === "") {
+                document.getElementById("emailError").innerText = "Email is required.";
+                isValid = false;
+            } else if (!email.match(emailPattern)) {
+                document.getElementById("emailError").innerText = "Enter a valid email.";
+                isValid = false;
+            }
+
+            if (isValid) {
+                alert("Form submitted successfully!");
+            }
+            return isValid;
+        }
+    </script>
+</body>
+</html>

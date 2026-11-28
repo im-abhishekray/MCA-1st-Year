@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Web Toolkit</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f9fc;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 20px;
+            max-width: 500px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #ccc;
+        }
+        #slidePanel {
+            display: none;
+            padding: 10px;
+            background: #eef;
+            margin-top: 8px;
+        }
+        #mouseTarget {
+            border: 1px solid #888;
+            padding: 8px;
+            text-align: center;
+            background: #fafafa;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Interactive Web Toolkit</h2>
+
+        <div class="section">
+            <h3>1. Sum of N Numbers</h3>
+            <input type="number" id="nVal" placeholder="Enter N" style="width: 120px;">
+            <button onclick="calcSum()">Calculate Sum</button>
+            <p id="sumAns"></p>
+        </div>
+
+        <div class="section">
+            <h3>2. Temperature Conversion</h3>
+            <input type="number" id="cVal" placeholder="Celsius" style="width: 120px;">
+            <button onclick="calcTemp()">Convert</button>
+            <p id="tempAns"></p>
+        </div>
+
+        <div class="section">
+            <h3>3. Form Validation</h3>
+            <form onsubmit="return validateMiniForm()">
+                <p>Name: <input type="text" id="miniName"></p>
+                <p>Email: <input type="text" id="miniEmail"></p>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <div class="section">
+            <h3>4. Slide Toggle Demo</h3>
+            <button id="btnSlide">Toggle Message</button>
+            <div id="slidePanel">Hello! Slide toggle message displayed.</div>
+        </div>
+
+        <div class="section">
+            <h3>5. Keyboard & Mouse Events</h3>
+            <div id="mouseTarget">Click or hover over me</div>
+            <input type="text" id="keyTarget" placeholder="Type here..." style="margin-top: 8px; width: 95%;">
+            <p id="eventStatus">Status: Ready</p>
+        </div>
+
+        <div>
+            <h3>6. Accordion</h3>
+            <div id="accordionDemo">
+                <h4>HTML</h4>
+                <div>HyperText Markup Language</div>
+                <h4>CSS</h4>
+                <div>Cascading Style Sheets</div>
+                <h4>JavaScript</h4>
+                <div>Interactive web scripting language</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function calcSum() {
+            let n = parseInt(document.getElementById("nVal").value);
+            let s = 0;
+            for (let i = 1; i <= n; i++) s += i;
+            document.getElementById("sumAns").innerText = "Sum = " + s;
+        }
+
+        function calcTemp() {
+            let c = parseFloat(document.getElementById("cVal").value);
+            let f = (c * 9/5) + 32;
+            document.getElementById("tempAns").innerText = c + "°C = " + f.toFixed(2) + "°F";
+        }
+
+        function validateMiniForm() {
+            let name = document.getElementById("miniName").value.trim();
+            let email = document.getElementById("miniEmail").value.trim();
+            if (!name || !email) {
+                alert("All fields are required!");
+                return false;
+            }
+            alert("Validation successful!");
+            return false;
+        }
+
+        $(document).ready(function() {
+            $("#btnSlide").click(function() {
+                $("#slidePanel").slideToggle();
+            });
+
+            $("#mouseTarget").click(function() {
+                $("#eventStatus").text("Status: Mouse clicked target!");
+            }).mouseenter(function() {
+                $(this).css("background", "#ffffcc");
+            }).mouseleave(function() {
+                $(this).css("background", "#fafafa");
+            });
+
+            $("#keyTarget").keyup(function(e) {
+                $("#eventStatus").text("Status: Key pressed: " + e.key);
+            });
+
+            $("#accordionDemo").accordion({ collapsible: true });
+        });
+    </script>
+</body>
+</html>

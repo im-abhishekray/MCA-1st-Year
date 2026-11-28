@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 13 - jQuery Accordion</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #accordion {
+            max-width: 400px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Web Technologies Accordion</h2>
+
+    <div id="accordion">
+        <h3>HTML</h3>
+        <div>
+            <p>HyperText Markup Language standard for creating web pages.</p>
+        </div>
+
+        <h3>CSS</h3>
+        <div>
+            <p>Cascading Style Sheets used for styling document look and formatting.</p>
+        </div>
+
+        <h3>JavaScript</h3>
+        <div>
+            <p>Lightweight programming language to make web pages interactive.</p>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $("#accordion").accordion({
+                collapsible: true
+            });
+        });
+    </script>
+</body>
+</html>

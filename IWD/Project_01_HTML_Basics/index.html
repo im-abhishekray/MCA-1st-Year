@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Basics Showcase</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .container {
+            border: 2px solid #333;
+            padding: 20px;
+            max-width: 650px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        th, td {
+            border: 1px solid #777;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Web Starter Pack</h1>
+
+        <h2>1. Lists in HTML</h2>
+        <b>Ordered List</b>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+        <b>Unordered List</b>
+        <ul>
+            <li>Notebook</li>
+            <li>Pen</li>
+            <li>Eraser</li>
+        </ul>
+
+        <b>Definition List</b>
+        <dl>
+            <dt>HTML</dt>
+            <dd>Language for creating web pages</dd>
+            <dt>CSS</dt>
+            <dd>Styles the structure</dd>
+        </dl>
+
+        <hr>
+
+        <h2>2. User Info Table</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+                <th>Mobile</th>
+            </tr>
+            <tr>
+                <td>Aryan</td>
+                <td>21</td>
+                <td>Kolkata</td>
+                <td>9876543210</td>
+            </tr>
+            <tr>
+                <td>Meera</td>
+                <td>23</td>
+                <td>Delhi</td>
+                <td>9123456789</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>3. Navigation Pages</h2>
+        <a href="page2.html">Go to Page 2 &rarr;</a>
+
+        <hr>
+
+        <h2>4. Registration Form</h2>
+        <form>
+            <p>Name: <input type="text" name="name"></p>
+            <p>Email: <input type="email" name="email"></p>
+            <p>
+                Gender:
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+            </p>
+            <p>
+                City:
+                <select name="city">
+                    <option>Kolkata</option>
+                    <option>Delhi</option>
+                </select>
+            </p>
+            <p>Password: <input type="password" name="password"></p>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>

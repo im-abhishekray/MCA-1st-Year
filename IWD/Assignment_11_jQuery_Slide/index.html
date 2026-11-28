@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 11 - jQuery Slide Toggle</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        #panel {
+            padding: 40px;
+            text-align: center;
+            background-color: #e5eecc;
+            border: 1px solid #c3c3c3;
+            margin-top: 15px;
+            width: 250px;
+        }
+        button {
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2>jQuery Slide Effects</h2>
+    <button id="toggleBtn">Toggle Message</button>
+
+    <div id="panel">Hello! This is sliding panel content.</div>
+
+    <script>
+        $(document).ready(function() {
+            $("#toggleBtn").click(function() {
+                $("#panel").slideToggle("slow");
+            });
+        });
+    </script>
+</body>
+</html>
