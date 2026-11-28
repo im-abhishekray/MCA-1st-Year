@@ -58,4 +58,4 @@ MCA-1st-Year/
 
 ## Author
 - **Abhishek Ray** — MCA (2026–2028), Brainware University
-- GitHub: [@abhishek-ray-dta](https://github.com/abhishek-ray-dta)
+- GitHub: [@im-abhishekray](https://github.com/im-abhishekray)
